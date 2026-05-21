@@ -1,0 +1,15 @@
+Testando o exercicio pratico:
+Não = 0
+Sim = 1
+Testando com 0 e 0 (Não Estudou e Não Fez o trabalho):
+Passou?
+0
+Testando com 0 e 1 (Não Estudou e Fez o trabalho):
+Passou?
+0
+Testando com 1 e 0 (Estudou e Não Fez o trabalho):
+Passou?
+1
+Testando com 1 e 1 (Estudou e Fez o trabalho):
+Passou?
+1
